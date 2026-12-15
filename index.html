@@ -211,7 +211,8 @@ function sendMsg(){
 
   setTimeout(()=>{
     msgs.innerHTML += '<div style="background:#f0f0f0; padding:8px; border-radius:10px; margin-bottom:8px;">' + reply + '</div>';
-    msgs.scrollTop = msgs.scrollHeight;
+   speakText(reply);
+   msgs.scrollTop = msgs.scrollHeight;
   }, 400);
   input.value = '';
 }
