@@ -150,6 +150,66 @@ function addMsg(){
   document.getElementById('readerMsg').value = '';
 }
 </script>
+ <!-- المكتبة بتتكلم - كل الكتب -->
+<div id="chatBtn" onclick="toggleChat()" style="position:fixed; bottom:20px; right:20px; background:#1a3a2a; color:white; padding:15px; border-radius:50%; cursor:pointer; font-size:22px; z-index:999;">💬</div>
+
+<div id="chatBox" style="display:none; position:fixed; bottom:80px; right:20px; width:320px; background:white; border-radius:15px; box-shadow:0 0 15px rgba(0,0,0,0.3); z-index:999; overflow:hidden;">
+  <div style="background:#1a3a2a; color:white; padding:12px; text-align:center; font-weight:bold;">اسأل مكتبة محمود 📚</div>
+  <div id="chatMsgs" style="padding:12px; height:250px; overflow-y:auto; text-align:right;">
+    <div style="background:#f0f0f0; padding:8px; border-radius:10px; margin-bottom:8px;">أهلاً بيك! أنا عارف الـ 5 كتب كلهم. اكتب "كتبك إيه؟" وأنا أقولك عليهم كلهم، أو اسألني عن أي كتاب فيهم.</div>
+  </div>
+  <div style="display:flex; padding:8px;">
+    <input id="chatInput" placeholder="اكتب اسم الكتاب..." style="flex:1; padding:8px; border-radius:10px; border:1px solid #ccc;">
+    <button onclick="sendMsg()" style="background:#1a3a2a; color:white; border:none; padding:8px 12px; border-radius:10px; margin-right:5px;">ابعت</button>
+  </div>
+</div>
+
+<script>
+function toggleChat(){
+  let box = document.getElementById('chatBox');
+  box.style.display = box.style.display === 'none' ? 'block' : 'none';
+}
+function sendMsg(){
+  let input = document.getElementById('chatInput');
+  let text = input.value.trim();
+  if(!text) return;
+  let msgs = document.getElementById('chatMsgs');
+  msgs.innerHTML += '<div style="background:#1a3a2a; color:white; padding:8px; border-radius:10px; margin-bottom:8px;">' + text + '</div>';
+  let t = text.toLowerCase();
+  let reply = "الكتاب ده هتلاقي حكايته كاملة في المكتبة 📖 جرب تكتب: كتبك إيه؟";
+
+  if(t.includes('كتبك') || t.includes('كتب') || t.includes('عندك ايه')){
+    reply = "عندي 5 كتب:<br>1- فلسطين... حكاية أرض لم تنتهِ<br>2- خارج حدود الحكاية<br>3- 67 يوم سقطت الرحمة<br>4- من جراح النكسة إلي أنياب العبور<br>5- حين دقت القلوب على أبواب مصر<br><br>اسألني عن أي واحد فيهم!";
+  }
+  else if(t.includes('فلسطين')){
+    reply = "فلسطين... حكاية أرض لم تنتهِ: من أول حضارة عدت على فلسطين، للقدس، لوعد بلفور، للنكبة 1948، لحد غزة. حكاية أرض لم تغادر ذاكرة أهلها.";
+  }
+  else if(t.includes('خارج') || t.includes('حدود')){
+    reply = "خارج حدود الحكاية: الكتاب اللي بيكسر حدود الحكاية العادية، وبيوديك لحتة محدش حكاها قبل كده. لو بتحب المفاجآت، ابدأ بيه.";
+  }
+  else if(t.includes('67') || t.includes('رحمة') || t.includes('سقطت')){
+    reply = "67 يوم سقطت الرحمة: 67 يوم غيروا كل حاجة، أيام الرحمة فيها سقطت والإنسانية اتحطت على المحك. كتاب هيوجعك وهيفضل معاك.";
+  }
+  else if(t.includes('نكسة') || t.includes('عبور') || t.includes('جراح')){
+    reply = "من جراح النكسة إلي أنياب العبور: من وجع 1967 لحد نصر العبور، حكاية شعب اتجرح وقام تاني بأسنانه، ورجع كرامته.";
+  }
+  else if(t.includes('قلوب') || t.includes('مصر') || t.includes('ابواب')){
+    reply = "حين دقت القلوب على أبواب مصر: حكاية القلوب اللي خبطت على باب مصر، ومصر فتحت. حكاية دفا وانتماء وحب للبلد دي.";
+  }
+  else if(t.includes('محمود') || t.includes('مين انت')){
+    reply = "أنا محمود يسري العزب، كاتب مصري من البحيرة، بكتب عن التاريخ والحكايات اللي مينفعش تتنسي.";
+  }
+  else if(t.includes('سلام') || t.includes('اهلا')){
+    reply = "أهلاً وسهلاً نورت مكتبتي! اسألني: كتبك إيه؟";
+  }
+
+  setTimeout(()=>{
+    msgs.innerHTML += '<div style="background:#f0f0f0; padding:8px; border-radius:10px; margin-bottom:8px;">' + reply + '</div>';
+    msgs.scrollTop = msgs.scrollHeight;
+  }, 400);
+  input.value = '';
+}
+</script>
 <header><div class="wrap nav">
 <a class="brand" href="#home">مكتبة محمود يسري العزب<small>رحلة بين صفحات التاريخ والحضارة والإنسان</small></a>
 <nav aria-label="القائمة الرئيسية"><a href="#home">الرئيسية</a><a href="#books">جميع الكتب</a><a href="#about">عن الكاتب</a><a href="#rights">حقوق النشر</a></nav>
