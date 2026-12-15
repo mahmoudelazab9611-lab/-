@@ -177,6 +177,7 @@ utter.pitch = 1;
 let voices = window.speechSynthesis.getVoices();
 let arVoice = voices.find(v => v.lang.startsWith('ar'));
 if(arVoice) utter.voice = arVoice;
+  <button onclick="startListening()" style="background:white; border:none; padding:8px; cursor:pointer; font-size:18px;">🎤</button>
   window.speechSynthesis.speak(utter);
  }
 function toggleChat(){
