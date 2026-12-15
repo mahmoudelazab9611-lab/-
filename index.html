@@ -166,6 +166,12 @@ function addMsg(){
 
 <script>
 function toggleChat(){
+ function speakText(text){
+  let clean = text.replace(/<[^>]*>/g, '');
+  let utter = new SpeechSynthesisUtterance(clean);
+  utter.lang = 'ar-EG';
+  window.speechSynthesis.speak(utter);
+ }
   let box = document.getElementById('chatBox');
   box.style.display = box.style.display === 'none' ? 'block' : 'none';
 }
