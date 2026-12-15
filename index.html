@@ -165,16 +165,16 @@ function addMsg(){
 </div>
 
 <script>
-function toggleChat(){
  function speakText(text){
   let clean = text.replace(/<[^>]*>/g, '');
   let utter = new SpeechSynthesisUtterance(clean);
   utter.lang = 'ar-EG';
   window.speechSynthesis.speak(utter);
  }
+function toggleChat(){
   let box = document.getElementById('chatBox');
   box.style.display = box.style.display === 'none' ? 'block' : 'none';
-}
+  }
 function sendMsg(){
   let input = document.getElementById('chatInput');
   let text = input.value.trim();
