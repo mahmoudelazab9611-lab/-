@@ -162,6 +162,7 @@ function addMsg(){
     <input id="chatInput" placeholder="اكتب اسم الكتاب..." style="flex:1; padding:8px; border-radius:10px; border:1px solid #ccc;">
     <button onclick="sendMsg()" style="background:#1a3a2a; color:white; border:none; padding:8px 12px; border-radius:10px; margin-right:5px;">ابعت</button>
   <button onclick="voiceOn=!voiceOn; this.textContent=voiceOn?'🔊':'🔇'; if(!voiceOn) window.speechSynthesis.cancel();" style="background:white; border:none; padding:8px; cursor:pointer; font-size:18px;">🔊</button>
+  <button onclick="startListening()" style="background:white; border:none; padding:8px; cursor:pointer; font-size:18px;">🎤</button>
   </div>
 </div>
 
@@ -176,9 +177,19 @@ function addMsg(){
 utter.pitch = 1;
 let voices = window.speechSynthesis.getVoices();
 let arVoice = voices.find(v => v.lang.startsWith('ar'));
-<button onclick="startListening()" style="background:white; border:none; padding:8px; cursor:pointer; font-size:18px;">🎤</button>
   if(arVoice) utter.voice = arVoice;
   window.speechSynthesis.speak(utter);
+ }
+ function startListening(){
+  let Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if(!Rec){ alert('متصفحك مش بيدعم المايك'); return; }
+  let rec = new Rec();
+  rec.lang = 'ar-EG';
+  rec.onresult = function(e){
+    document.getElementById('chatInput').value = e.results[0][0].transcript;
+    sendMsg();
+  };
+  rec.start();
  }
 function toggleChat(){
   let box = document.getElementById('chatBox');
