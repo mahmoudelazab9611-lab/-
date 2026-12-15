@@ -165,7 +165,9 @@ function addMsg(){
 </div>
 
 <script>
+ let voiceOn = true;
  function speakText(text){
+  if(!voiceOn) return;
   let clean = text.replace(/<[^>]*>/g, '');
   let utter = new SpeechSynthesisUtterance(clean);
   utter.lang = 'ar-EG';
