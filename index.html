@@ -161,6 +161,7 @@ function addMsg(){
   <div style="display:flex; padding:8px;">
     <input id="chatInput" placeholder="اكتب اسم الكتاب..." style="flex:1; padding:8px; border-radius:10px; border:1px solid #ccc;">
     <button onclick="sendMsg()" style="background:#1a3a2a; color:white; border:none; padding:8px 12px; border-radius:10px; margin-right:5px;">ابعت</button>
+  <button onclick="voiceOn=!voiceOn; this.textContent=voiceOn?'🔊':'🔇'; if(!voiceOn) window.speechSynthesis.cancel();" style="background:white; border:none; padding:8px; cursor:pointer; font-size:18px;">🔊</button>
   </div>
 </div>
 
