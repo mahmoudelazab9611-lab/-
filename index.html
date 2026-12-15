@@ -15,46 +15,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
- <!-- اقتباس اليوم - فلسطين -->
-<div style="background:#1a3a2a; color:white; padding:20px; border-radius:15px; text-align:center; margin:20px;">
-  <h3>🌿 اقتباس اليوم | من فلسطين</h3>
-  <p id="quote" style="font-size:20px; font-weight:bold;"></p>
-  <button onclick="newQuote()" style="padding:8px 15px; border:none; border-radius:10px; cursor:pointer;">اقتباس تاني ➡️</button>
-</div>
 
-<!-- جدار القراء -->
-<div style="background:#fff8e7; padding:20px; border-radius:15px; margin:20px; text-align:center;">
-  <h3>✍️ جدار القرّاء - فلسطين</h3>
-  <p>إيه الجملة اللي لمستك في الكتاب؟ سيبها هنا</p>
-  <input id="readerName" placeholder="اسمك" style="padding:10px; width:80%; margin:5px; border-radius:10px; border:1px solid #ccc;">
-  <input id="readerMsg" placeholder="اكتب جملتك هنا..." style="padding:10px; width:80%; margin:5px; border-radius:10px; border:1px solid #ccc;">
-  <br>
-  <button onclick="addMsg()" style="background:#1a3a2a; color:white; padding:10px 20px; border:none; border-radius:10px; cursor:pointer;">انشر على الجدار</button>
-  <div id="wall" style="margin-top:15px; text-align:right;"></div>
-</div>
-
-<script>
-const quotes = [
-  "دي مش مجرد حكاية، دي حكاية أرض لم تغادر ذاكرة أهلها.",
-  "فلسطين مش أرض وبس، فلسطين ذاكرة بتقاوم النسيان.",
-  "من النكبة في 1948 لحد غزة، الحكاية لسه مخلصتش.",
-  "لو اتكتبت الحكاية صح، عمرها ما هتموت."
-];
-function newQuote(){
-  document.getElementById('quote').innerText = quotes[Math.floor(Math.random()*quotes.length)];
-}
-newQuote();
-
-function addMsg(){
-  let name = document.getElementById('readerName').value || 'قارئ';
-  let msg = document.getElementById('readerMsg').value;
-  if(!msg) return;
-  let div = document.createElement('div');
-  div.style.cssText = "background:white; padding:10px; margin:8px 0; border-radius:10px; border-right:4px solid #1a3a2a;";
-  div.innerHTML = "<b>" + name + ":</b> " + msg;
-  document.getElementById('wall').prepend(div);
-  document.getElementById('readerMsg').value = '';
-}
 </script>
  margin:0;color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9;
  background-color:#c89a5d;
