@@ -172,6 +172,11 @@ function addMsg(){
   let clean = text.replace(/<[^>]*>/g, '');
   let utter = new SpeechSynthesisUtterance(clean);
   utter.lang = 'ar-EG';
+  utter.rate = 0.95;
+utter.pitch = 1;
+let voices = window.speechSynthesis.getVoices();
+let arVoice = voices.find(v => v.lang.startsWith('ar'));
+if(arVoice) utter.voice = arVoice;
   window.speechSynthesis.speak(utter);
  }
 function toggleChat(){
