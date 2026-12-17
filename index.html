@@ -7,13 +7,27 @@
 <style>
 * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
 body { background:#000; color:#fff; }
-.top-img { width:100%; display:block; }
-header { display:flex; justify-content:space-between; align-items:center; padding:15px; }
-header a { color:#fff; text-decoration:none; margin:0 8px; font-weight:bold; }
-.hero { text-align:center; padding:30px 20px; }
-.hero h1 { font-size:38px; color:#d4af37; margin-bottom:12px; }
-.hero p { font-size:17px; line-height:1.9; }
-.btn { display:inline-block; background:#d4af37; color:#000; padding:12px 28px; border-radius:30px; text-decoration:none; font-weight:bold; margin-top:18px; }
+
+/* الصورة بالكلام جواها */
+.hero-box { position:relative; width:100%; }
+.hero-box img { width:100%; display:block; }
+
+/* الكلام في النص الأسود بس */
+.hero-text {
+  position:absolute;
+  top:50%; left:50%;
+  transform:translate(-50%,-50%);
+  width:52%;
+  text-align:center;
+}
+.hero-text h1 { font-size:26px; color:#d4af37; margin-bottom:10px; line-height:1.4; }
+.hero-text p { font-size:13px; line-height:1.8; }
+.btn { display:inline-block; background:#d4af37; color:#000; padding:9px 20px; border-radius:30px; text-decoration:none; font-weight:bold; margin-top:12px; font-size:14px; }
+
+/* القايمة فوق الصورة */
+header { position:absolute; top:0; left:0; width:100%; display:flex; justify-content:space-between; align-items:center; padding:12px; z-index:2; }
+header a { color:#fff; text-decoration:none; margin:0 6px; font-weight:bold; font-size:14px; text-shadow:0 0 5px #000; }
+
 section { max-width:800px; margin:25px auto; background:#111; padding:22px; border-radius:15px; }
 section h2 { color:#d4af37; margin-bottom:12px; }
 section p { line-height:1.9; }
@@ -22,17 +36,19 @@ footer { text-align:center; padding:20px; opacity:.7; }
 </head>
 <body>
 
-<img src="IMG-20261217-WA9837.jpg" class="top-img">
+<div class="hero-box">
+<img src="IMG-20261217-WA9837.jpg">
 
 <header>
 <div><b>محمود العزب</b></div>
 <div><a href="#about">من أنا</a><a href="#legacy">الإرث</a><a href="#contact">تواصل</a></div>
 </header>
 
-<div class="hero">
+<div class="hero-text">
 <h1>بن يسري العزب</h1>
 <p>إرث العائلة والفخامة<br>هذا المكان ليس مجرد موقع، بل بداية حكاية، حيث تلتقي الأصالة بالطموح.</p>
 <a class="btn" href="#about">اكتشف الحكاية</a>
+</div>
 </div>
 
 <section id="about">
