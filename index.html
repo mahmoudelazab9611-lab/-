@@ -1,345 +1,66 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#6f3c17">
-<meta name="description" content="مكتبة محمود يسري العزب، رحلة بين صفحات التاريخ والحضارة والإنسان.">
-<title>مكتبة محمود يسري العزب</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محمود العزب | بن يسري العزب</title>
 <style>
- /* جدار المعبد */
-body{
-    background-color: #0a0a0a !important;
-    background-image: url('IMG-20261217-WA9837.jpg') !important;
-    background-size: cover !important;
-    background-position: center !important;
-    background-attachment: fixed !important;
-    background-repeat: no-repeat !important;
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+body {
+background-image: url('IMG-20261217-WA9837.jpg');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-color: #000;
+color: #fff;
+min-height: 100vh;
 }
-header, .hero{
-  background: linear-gradient(#8a6a2f, #5a4318) !important;
-  color:#f5e6b8 !important;
-  border-bottom: 5px solid #d4af37;
-  text-align:center;
-}
-h1, h2, h3{
-  color:#5a4318 !important;
-  text-shadow: 1px 1px 0 #f5e6b8;
-}
-.card, article{
-  background:#efe3c2 !important;
-  border: 3px solid #8a6a2f !important;
-  border-radius: 5px !important;
-  box-shadow: 0 0 0 2px #d4af37, 0 5px 15px rgba(0,0,0,0.3) !important;
-}
-.temple-bar{
-  background:#1a3a2a;
-  color:#d4af37;
-  text-align:center;
-  padding:10px;
-  font-size:22px;
-  letter-spacing:5px;
-  border-top:3px solid #d4af37;
-  border-bottom:3px solid #d4af37;
-}
-:root{
- --papyrus:#e8c98d;--papyrus-light:#f4e3bd;--papyrus-dark:#c99b59;
- --ink:#48220f;--brown:#6b3518;--gold:#b78335;--deep:#29170e;
- --line:rgba(92,47,18,.42);--shadow:rgba(45,22,8,.28)
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-
-</script>
- margin:0;color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9;
- background-color:#000 !important;
-background-image:url('IMG-20261217-WA9837.jpg') !important;
-background-size:cover !important;
-background-position:center !important;
-}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,92%);margin:auto}
-header{
- position:sticky;top:0;z-index:10;color:#f6dfae;
- background:linear-gradient(90deg,#29170e,#573016 48%,#29170e);
- border-bottom:3px double #c79a50;box-shadow:0 5px 18px var(--shadow)
-}
-.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:10px 0}
-.brand{font-size:20px;font-weight:bold;color:#f4d89c}
-.brand small{display:block;font-size:11px;font-weight:normal;color:#dfc18a}
-nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:#f4dfb6}
-nav a:hover{color:#fff}
-.hero{
- position:relative;overflow:hidden;text-align:center;padding:65px 0 58px;
- border-bottom:5px double var(--brown);
- background:
-  linear-gradient(90deg,rgba(232,201,141,.88),rgba(246,226,187,.94),rgba(232,201,141,.88)),
-  repeating-linear-gradient(0deg,transparent 0 8px,rgba(105,57,22,.05) 8px 9px);
-}
-.hero:before,.hero:after{position:absolute;top:12px;color:rgba(95,48,18,.22);font-size:65px;line-height:1}
-.hero:before{content:"𓂀 𓆣 𓃭";right:3%}
-.hero:after{content:"𓇳 𓋹 𓊖";left:3%}
-.eyebrow{color:#87501f;font-size:13px;font-weight:bold;letter-spacing:.4px}
-h1{font-size:clamp(30px,5vw,54px);line-height:1.4;color:#54240e;margin:8px 0 10px;text-shadow:1px 2px 0 rgba(255,245,220,.65)}
-.hero p{max-width:760px;margin:0 auto;color:#603719;font-size:16px}
-.button,.read{
- display:inline-block;padding:9px 19px;border:1px solid #d8b36d;border-radius:5px;
- background:linear-gradient(#5b2c12,#2c170d);color:#f8dfaa;font-weight:bold;
- box-shadow:0 3px 8px var(--shadow);transition:.2s
-}
-.button:hover,.read:hover{transform:translateY(-2px);filter:brightness(1.12)}
-.button{margin-top:20px}
-section{padding:45px 0}
-.section-head{text-align:center;margin-bottom:24px}
-.section-title{font-size:30px;color:#55280f;margin:4px 0}
-.lead{color:#75451f;margin:0}
-.section-title:after{content:"";display:block;width:110px;height:3px;margin:7px auto;background:linear-gradient(90deg,transparent,#a66b2b,transparent)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.card{
- position:relative;overflow:hidden;padding:13px;text-align:center;
- background:linear-gradient(145deg,rgba(250,235,201,.94),rgba(222,188,132,.96));
- border:2px solid #93602c;outline:1px solid rgba(255,244,211,.8);outline-offset:-7px;
- box-shadow:0 8px 20px var(--shadow)
-}
-.card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(116,68,28,.27);pointer-events:none}
-.cover{
- min-height:205px;display:flex;align-items:center;justify-content:center;text-align:center;
- padding:24px 16px;margin:7px 5px 12px;position:relative;overflow:hidden;
- border:1px solid #a7773d;color:#55280f;
- background:
-  radial-gradient(ellipse at 50% 45%,rgba(255,249,226,.9),rgba(220,186,127,.7)),
-  repeating-linear-gradient(5deg,rgba(110,66,27,.04) 0 2px,transparent 2px 7px)
-}
-.cover:after{content:"";position:absolute;inset:7px;border:1px solid rgba(115,66,26,.42)}
-.cover strong{position:relative;z-index:1;font-size:22px;line-height:1.8}
-.cover small{display:block;font-size:12px;margin-top:12px;color:#805022;font-weight:normal}
-.info{position:relative;z-index:1}
-.tag{display:inline-block;color:#85501f;font-size:12px;border-bottom:1px solid #b98b4c;padding:0 12px 3px}
-.info h3{font-size:18px;color:#4e240f;line-height:1.65;margin:8px 0}
-.info p{font-size:13px;color:#704522;min-height:48px;margin:0 0 12px}
-.read{font-size:13px}
-.about{
- border-block:5px double #8a5727;
- background:linear-gradient(110deg,rgba(225,193,137,.9),rgba(246,228,191,.94),rgba(225,193,137,.9))
-}
-.about-box{display:grid;grid-template-columns:1.4fr .6fr;gap:24px;align-items:center}
-.about p{color:#67401f}
-.quote{padding:22px;text-align:center;border:2px solid #a8793c;background:rgba(247,231,197,.65);font-size:22px;color:#633315}
-.rights{padding:18px;border-right:4px solid #8c5728;background:rgba(247,230,194,.7);color:#5f381c}
-footer{padding:20px 0;text-align:center;color:#f2dcae;background:#2d190f;border-top:3px double #b98b4c;font-size:12px}
-@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-box{grid-template-columns:1fr}}
-@media(max-width:560px){
- .nav{flex-direction:column;align-items:center;text-align:center}
- nav{justify-content:center;gap:14px}
- .hero{padding:48px 0 42px}
- .hero:before,.hero:after{font-size:38px;top:5px}
- section{padding:34px 0}
- .grid{grid-template-columns:1fr}
- .cover{min-height:190px}
- .section-title{font-size:25px}
-}body {
-background-image: url('IMG-20261217-WA9837.jpg') !important;
-background-size: cover !important;
-background-position: center !important;
-}
-.hero, header, section, .card, .about, .about-box {
-background: rgba(0,0,0,0.20) !important;
-background-image: none !important;
-}
+.overlay { background: rgba(0,0,0,0.55); min-height: 100vh; padding: 20px; }
+header { display:flex; justify-content:space-between; align-items:center; padding:15px; }
+header a { color:#fff; text-decoration:none; margin:0 10px; font-weight:bold; }
+.hero { text-align:center; padding: 80px 20px; }
+.hero h1 { font-size: 42px; margin-bottom:15px; }
+.hero p { font-size: 18px; line-height:1.8; }
+.btn { display:inline-block; background:#d4af37; color:#000; padding:12px 25px; border-radius:30px; text-decoration:none; font-weight:bold; margin-top:20px; }
+section { max-width:800px; margin:40px auto; background: rgba(0,0,0,0.6); padding:25px; border-radius:15px; }
+section h2 { margin-bottom:15px; color:#d4af37; }
+section p { line-height:1.9; }
+.card { background: rgba(255,255,255,0.1); padding:15px; border-radius:12px; margin:10px 0; }
+footer { text-align:center; padding:20px; opacity:0.8; }
 </style>
 </head>
 <body>
- <div class="temple-bar">𓀀 𓂀 𓆣 𓁛 𓅓 𓇋 𓀀 𓂀 𓆣 𓁛 𓅓 𓇋</div>
- <!-- اقتباس اليوم - فلسطين -->
-<div style="background:#1a3a2a; color:white; padding:20px; border-radius:15px; text-align:center; margin:20px;">
-  <h3>🌿 اقتباس اليوم | من فلسطين</h3>
-  <p id="quote" style="font-size:20px; font-weight:bold;"></p>
-  <button onclick="newQuote()" style="padding:8px 15px; border:none; border-radius:10px; cursor:pointer;">اقتباس تاني ➡️</button>
+<div class="overlay">
+<header>
+<div><b>محمود العزب</b></div>
+<div><a href="#about">من أنا</a><a href="#legacy">الإرث</a><a href="#contact">تواصل</a></div>
+</header>
+
+<div class="hero">
+<h1>بن يسري العزب</h1>
+<p>إرث العائلة والفخامة<br>هذا المكان ليس مجرد موقع، بل بداية حكاية، حيث تلتقي الأصالة بالطموح، وحيث يُصنع المستقبل بهدوء وثقة.</p>
+<a class="btn" href="#about">اكتشف الحكاية</a>
 </div>
 
-<!-- جدار القراء -->
-<div style="background:#fff8e7; padding:20px; border-radius:15px; margin:20px; text-align:center;">
-  <h3>✍️ جدار القرّاء - فلسطين</h3>
-  <p>إيه الجملة اللي لمستك في الكتاب؟ سيبها هنا</p>
-  <input id="readerName" placeholder="اسمك" style="padding:10px; width:80%; margin:5px; border-radius:10px; border:1px solid #ccc;">
-  <input id="readerMsg" placeholder="اكتب جملتك هنا..." style="padding:10px; width:80%; margin:5px; border-radius:10px; border:1px solid #ccc;">
-  <br>
-  <button onclick="addMsg()" style="background:#1a3a2a; color:white; padding:10px 20px; border:none; border-radius:10px; cursor:pointer;">انشر على الجدار</button>
-  <div id="wall" style="margin-top:15px; text-align:right;"></div>
+<section id="about">
+<h2>من أنا</h2>
+<p>أنا محمود العزب، بن يسري العزب. أؤمن أن الأصل والاحترام هما أساس أي نجاح، وأن الطموح الهادي أقوى من أي ضجيج.</p>
+<div class="card">الاسم: محمود العزب</div>
+<div class="card">العائلة: آل العزب - بلبيس، الشرقية</div>
+</section>
+
+<section id="legacy">
+<h2>الإرث</h2>
+<p>إرثنا هو الكرامة والجدعنة واحترام الناس. بنكمل الطريق بنفس الأصل، وبنبني مستقبل يليق باسم العائلة.</p>
+</section>
+
+<section id="contact">
+<h2>تواصل معي</h2>
+<p>فيسبوك وانستجرام: benyosrielazab</p>
+</section>
+
+<footer>© 2026 محمود العزب - جميع الحقوق محفوظة</footer>
 </div>
-
-<script>
-const quotes = [
-  "دي مش مجرد حكاية، دي حكاية أرض لم تغادر ذاكرة أهلها.",
-  "فلسطين مش أرض وبس، فلسطين ذاكرة بتقاوم النسيان.",
-  "من النكبة في 1948 لحد غزة، الحكاية لسه مخلصتش.",
-  "لو اتكتبت الحكاية صح، عمرها ما هتموت."
-];
-function newQuote(){
-  document.getElementById('quote').innerText = quotes[Math.floor(Math.random()*quotes.length)];
-}
-newQuote();
-
-function addMsg(){
-  let name = document.getElementById('readerName').value || 'قارئ';
-  let msg = document.getElementById('readerMsg').value;
-  if(!msg) return;
-  let div = document.createElement('div');
-  div.style.cssText = "background:white; padding:10px; margin:8px 0; border-radius:10px; border-right:4px solid #1a3a2a;";
-  div.innerHTML = "<b>" + name + ":</b> " + msg;
-  document.getElementById('wall').prepend(div);
-  document.getElementById('readerMsg').value = '';
-}
-</script>
- <!-- المكتبة بتتكلم - كل الكتب -->
-<div id="chatBtn" onclick="toggleChat()" style="position:fixed; bottom:20px; right:20px; background:#1a3a2a; color:white; padding:15px; border-radius:50%; cursor:pointer; font-size:22px; z-index:999;">💬</div>
-
-<div id="chatBox" style="display:none; position:fixed; bottom:80px; right:20px; width:320px; background:white; border-radius:15px; box-shadow:0 0 15px rgba(0,0,0,0.3); z-index:999; overflow:hidden;">
-  <div style="background:#1a3a2a; color:white; padding:12px; text-align:center; font-weight:bold;">اسأل مكتبة محمود 📚</div>
-  <div id="chatMsgs" style="padding:12px; height:250px; overflow-y:auto; text-align:right;">
-    <div style="background:#f0f0f0; padding:8px; border-radius:10px; margin-bottom:8px;">أهلاً بيك! أنا عارف الـ 5 كتب كلهم. اكتب "كتبك إيه؟" وأنا أقولك عليهم كلهم، أو اسألني عن أي كتاب فيهم.</div>
-  </div>
-  <div style="display:flex; padding:8px;">
-    <input id="chatInput" placeholder="اكتب اسم الكتاب..." style="flex:1; padding:8px; border-radius:10px; border:1px solid #ccc;">
-    <button onclick="sendMsg()" style="background:#1a3a2a; color:white; border:none; padding:8px 12px; border-radius:10px; margin-right:5px;">ابعت</button>
-  <button onclick="voiceOn=!voiceOn; this.textContent=voiceOn?'🔊':'🔇'; if(!voiceOn) window.speechSynthesis.cancel();" style="background:white; border:none; padding:8px; cursor:pointer; font-size:18px;">🔊</button>
-  <button onclick="startListening()" style="background:white; border:none; padding:8px; cursor:pointer; font-size:18px;">🎤</button>
-  </div>
-</div>
-
-<script>
- let voiceOn = true;
- function speakText(text){
-  if(!voiceOn) return;
-  let clean = text.replace(/<[^>]*>/g, '');
-  let utter = new SpeechSynthesisUtterance(clean);
-  utter.lang = 'ar-EG';
-  utter.rate = 0.95;
-utter.pitch = 1;
-let voices = window.speechSynthesis.getVoices();
-let arVoice = voices.find(v => v.lang.startsWith('ar'));
-  if(arVoice) utter.voice = arVoice;
-  window.speechSynthesis.speak(utter);
- }
- function startListening(){
-  let Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if(!Rec){ alert('متصفحك مش بيدعم المايك'); return; }
-  let rec = new Rec();
-  rec.lang = 'ar-EG';
-  rec.onresult = function(e){
-    document.getElementById('chatInput').value = e.results[0][0].transcript;
-    sendMsg();
-  };
-  rec.start();
- }
-function toggleChat(){
-  let box = document.getElementById('chatBox');
-  box.style.display = box.style.display === 'none' ? 'block' : 'none';
-  }
-function sendMsg(){
-  let input = document.getElementById('chatInput');
-  let text = input.value.trim();
-  if(!text) return;
-  let msgs = document.getElementById('chatMsgs');
-  msgs.innerHTML += '<div style="background:#1a3a2a; color:white; padding:8px; border-radius:10px; margin-bottom:8px;">' + text + '</div>';
-  let t = text.toLowerCase();
-  let reply = "الكتاب ده هتلاقي حكايته كاملة في المكتبة 📖 جرب تكتب: كتبك إيه؟";
-
-  if(t.includes('كتبك') || t.includes('كتب') || t.includes('عندك ايه')){
-    reply = "عندي 5 كتب:<br>1- فلسطين... حكاية أرض لم تنتهِ<br>2- خارج حدود الحكاية<br>3- 67 يوم سقطت الرحمة<br>4- من جراح النكسة إلي أنياب العبور<br>5- حين دقت القلوب على أبواب مصر<br><br>اسألني عن أي واحد فيهم!";
-  }
-  else if(t.includes('فلسطين')){
-    reply = "فلسطين... حكاية أرض لم تنتهِ: من أول حضارة عدت على فلسطين، للقدس، لوعد بلفور، للنكبة 1948، لحد غزة. حكاية أرض لم تغادر ذاكرة أهلها.";
-  }
-  else if(t.includes('خارج') || t.includes('حدود')){
-    reply = "خارج حدود الحكاية: الكتاب اللي بيكسر حدود الحكاية العادية، وبيوديك لحتة محدش حكاها قبل كده. لو بتحب المفاجآت، ابدأ بيه.";
-  }
-  else if(t.includes('67') || t.includes('رحمة') || t.includes('سقطت')){
-    reply = "67 يوم سقطت الرحمة: 67 يوم غيروا كل حاجة، أيام الرحمة فيها سقطت والإنسانية اتحطت على المحك. كتاب هيوجعك وهيفضل معاك.";
-  }
-  else if(t.includes('نكسة') || t.includes('عبور') || t.includes('جراح')){
-    reply = "من جراح النكسة إلي أنياب العبور: من وجع 1967 لحد نصر العبور، حكاية شعب اتجرح وقام تاني بأسنانه، ورجع كرامته.";
-  }
-  else if(t.includes('قلوب') || t.includes('مصر') || t.includes('ابواب')){
-    reply = "حين دقت القلوب على أبواب مصر: حكاية القلوب اللي خبطت على باب مصر، ومصر فتحت. حكاية دفا وانتماء وحب للبلد دي.";
-  }
-  else if(t.includes('محمود') || t.includes('مين انت')){
-    reply = "أنا محمود يسري العزب، كاتب مصري من البحيرة، بكتب عن التاريخ والحكايات اللي مينفعش تتنسي.";
-  }
-  else if(t.includes('سلام') || t.includes('اهلا')){
-    reply = "أهلاً وسهلاً نورت مكتبتي! اسألني: كتبك إيه؟";
-  }
-
-  setTimeout(()=>{
-    msgs.innerHTML += '<div style="background:#f0f0f0; padding:8px; border-radius:10px; margin-bottom:8px;">' + reply + '</div>';
-   speakText(reply);
-   msgs.scrollTop = msgs.scrollHeight;
-  }, 400);
-  input.value = '';
-}
-</script>
-<header><div class="wrap nav">
-<a class="brand" href="#home">مكتبة محمود يسري العزب<small>رحلة بين صفحات التاريخ والحضارة والإنسان</small></a>
-<nav aria-label="القائمة الرئيسية"><a href="#home">الرئيسية</a><a href="#books">جميع الكتب</a><a href="#about">عن الكاتب</a><a href="#rights">حقوق النشر</a></nav>
-</div></header>
-<main id="home">
-<section class="hero"><div class="wrap">
-<div class="eyebrow">✦ دار المخطوطات والكتب التاريخية ✦</div>
-<h1>مكتبة محمود يسري العزب</h1>
-<p>رحلة بين صفحات التاريخ والحضارة والإنسان</p>
-<a class="button" href="#books">تصفّح رفوف المكتبة</a>
-</div></section>
-
-<section id="books"><div class="wrap">
-<div class="section-head">
-<div class="eyebrow">إصدارات الكاتب</div><h2 class="section-title">رفوف المكتبة</h2>
-<p class="lead">اختر مخطوطتك، وافتح صفحات الحكاية.</p>
-</div>
-<div class="grid">
-<article class="card">
-`<img src="khareg.jpg" style="width:100%; height:380px; object-fit:contain;` display:block;">
-<div class="info"><span class="tag">عمل أدبي</span><h3>خارج حدود الحكاية</h3>
-<p>تأملات في الإنسان والحياة وما وراء الحكايات الظاهرة.</p>
-<a class="read" href="books/DOC-20261107-WA0003.pdf" target="_blank" rel="noopener">اقرأ الكتاب</a></div>
-</article>
-<article class="card">
-`<img src="qoloub.jpg" style="width:100%; height:380px; object-fit:contain;` display:block;">
-<div class="info"><span class="tag">كتاب تاريخي</span><h3>حين دقّت القلوب على أبواب مصر</h3>
-<p>شخصيات من خارجها تركت أثرًا في تاريخها.</p>
-<a class="read" href="books/حين-دقت-القلوب-على-ابواب-مصر.pdf" target="_blank" rel="noopener">اقرأ الكتاب</a></div>
-</article>
-<article class="card"
- `<img src="sinai2.jpg"` style="width:100%; height:380px; object-fit:contain;` display:block;">`
-<div class="info"><span class="tag">كتاب تاريخي</span><h3>سيناء 67: يوم سقطت الرحمة</h3>
-<p>الملف المنسي لجنود مصر في النكسة.</p>
-<a class="read" href="books/DOC-20260903-WA0003.pdf" target="_blank" rel="noopener">اقرأ الكتاب</a></div>
-</article>
-<article class="card">
-`<img src="naksa.jpg" style="width:100%; height:380px; object-fit:contain;` display:block;">
-<div class="info"><span class="tag">كتاب تاريخي</span><h3>من جراح النكسة إلى أنياب العبور</h3>
-<p>من آثار النكسة إلى الطريق نحو العبور.</p>
-<a class="read" href="books/DOC-20260904-WA0000.pdf" target="_blank" rel="noopener">اقرأ الكتاب</a></div>
-</article>
-<article class="card">
-`<img src="palestine.jpg" style="width:100%; height:380px; object-fit:contain;` display:block;">`
-<div class="info"><span class="tag">كتاب</span><h3>فلسطين... حكاية أرض لم تنتهِ</h3>
-<p>حكاية الأرض وما تحمله من تاريخ وذاكرة وصمود.</p>
-<a class="read" href="books/Palestine.pdf" target="_blank" rel="noopener">اقرأ الكتاب</a></div>
-</article>
-</div></div></section>
-
-<section class="about" id="about"><div class="wrap about-box">
-<div><div class="eyebrow">عن صاحب المكتبة</div><h2 class="section-title">محمود يسري العزب</h2>
-<p>محمود يسري العزب، كاتب وباحث مهتم بالتاريخ المصري والعربي، وابن قرية سنجيد التابعة لمركز أجا بمحافظة الدقهلية. تخرّج في جامعة الأزهر، قسم التاريخ والحضارة، ويعتز بانتمائه إلى الأزهر الشريف وما يمثله من علم وأصالة.</p>
-<p>تتنوع كتاباته بين التاريخ والأدب والفكر، ويسعى من خلالها إلى الاقتراب من الأحداث والشخصيات والتفاصيل الإنسانية التي صنعت الحكايات الكبرى، جامعًا بين السرد والتوثيق والتأمل.</p></div>
-<div class="quote">«لأن التاريخ لا يموت...<br>ولأن الكتاب حياة أخرى»</div>
-</div></section>
-
-<section id="rights"><div class="wrap">
-<div class="eyebrow">حماية الإبداع</div><h2 class="section-title">حقوق الطبع والنشر</h2>
-<div class="rights">جميع حقوق التأليف والطبع والنشر والتوزيع محفوظة للمؤلف محمود يسري العزب. إتاحة الكتب للقراءة عبر هذه المكتبة لا تمنح إذنًا بإعادة نشرها أو توزيعها أو استخدامها تجاريًا دون موافقة كتابية مسبقة من صاحب الحقوق.</div>
-</div></section>
-</main>
-<footer>© 2026 مكتبة محمود يسري العزب. جميع الحقوق محفوظة.</footer>
-</body></html>
+</body>
+</html>
