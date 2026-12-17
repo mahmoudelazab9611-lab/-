@@ -7,16 +7,7 @@
 <style>
 * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
 body { background:#000; color:#fff; }
-
-/* الصورة ثابتة ومليا الشاشة كلها من غير ما تقص الجناب */
-.bg-img {
-  position:fixed; top:0; left:0;
-  width:100vw; height:100vh;
-  object-fit: fill;
-  z-index:-1;
-}
-
-/* الكلام كله في النص الأسود */
+.bg-img { position:fixed; top:0; left:0; width:100vw; height:100vh; object-fit:fill; z-index:-1; }
 .wrap { width:58%; margin:0 auto; text-align:center; position:relative; z-index:1; }
 header { display:flex; justify-content:space-between; align-items:center; padding:15px 5px; }
 header a { color:#fff; text-decoration:none; margin:0 5px; font-weight:bold; font-size:13px; text-shadow:0 0 5px #000; }
@@ -24,9 +15,13 @@ header a { color:#fff; text-decoration:none; margin:0 5px; font-weight:bold; fon
 .hero h1 { font-size:30px; color:#d4af37; margin-bottom:10px; text-shadow:0 0 10px #000; }
 .hero p { font-size:15px; line-height:1.8; text-shadow:0 0 8px #000; }
 .btn { display:inline-block; background:#d4af37; color:#000; padding:11px 24px; border-radius:30px; text-decoration:none; font-weight:bold; margin-top:16px; font-size:14px; }
-section { background: rgba(0,0,0,0.55); padding:20px 12px; border-radius:15px; margin:18px 0; border:1px solid rgba(212,175,55,0.3); }
-section h2 { color:#d4af37; margin-bottom:10px; }
+section { background: rgba(0,0,0,0.60); padding:20px 12px; border-radius:15px; margin:18px 0; border:1px solid rgba(212,175,55,0.3); }
+section h2 { color:#d4af37; margin-bottom:14px; }
 section p { line-height:1.9; font-size:14px; }
+.book { background: rgba(20,20,20,0.85); border-radius:12px; padding:12px; margin:14px 0; }
+.book img { width:100%; border-radius:10px; display:block; }
+.book h3 { color:#fff; margin:10px 0 8px; font-size:17px; }
+.book a { display:inline-block; background:#d4af37; color:#000; padding:9px 20px; border-radius:20px; text-decoration:none; font-weight:bold; font-size:14px; }
 footer { text-align:center; padding:20px; background:rgba(0,0,0,0.6); position:relative; z-index:1; }
 </style>
 </head>
@@ -37,23 +32,54 @@ footer { text-align:center; padding:20px; background:rgba(0,0,0,0.6); position:r
 <div class="wrap">
 <header>
 <div><b>محمود العزب</b></div>
-<div><a href="#about">من أنا</a><a href="#legacy">الإرث</a><a href="#contact">تواصل</a></div>
+<div><a href="#books">كتبي</a><a href="#about">من أنا</a><a href="#contact">تواصل</a></div>
 </header>
 
 <div class="hero">
 <h1>بن يسري العزب</h1>
-<p>إرث العائلة والفخامة<br>هذا المكان ليس مجرد موقع، بل بداية حكاية، حيث تلتقي الأصالة بالطموح.</p>
-<a class="btn" href="#about">اكتشف الحكاية</a>
+<p>مكتبة محمود يسري العزب<br>سلسلة كتب الكاتب الالكترونية</p>
+<a class="btn" href="#books">شوف كتبي</a>
 </div>
+
+<section id="books">
+<h2>كتبي</h2>
+<p>دي كتبي الحقيقية، دوس على الكتاب عشان تقراه.</p>
+
+<div class="book">
+<img src="palestine.jpg">
+<h3>فلسطين</h3>
+<a href="كتب/فلسطين.pdf">اقرأ الكتاب</a>
+</div>
+
+<div class="book">
+<img src="qoloub.jpg">
+<h3>هي حتة القلوب</h3>
+<a href="كتب/هي حتة القلوب على .... عصر مصر.pdf">اقرأ الكتاب</a>
+</div>
+
+<div class="book">
+<img src="naksa.jpg">
+<h3>النكسة</h3>
+<a href="كتب/DOC-20260903-WA0003.pdf">اقرأ الكتاب</a>
+</div>
+
+<div class="book">
+<img src="khareg.jpg">
+<h3>خارج</h3>
+<a href="كتب/DOC-20260904-WA0000.pdf">اقرأ الكتاب</a>
+</div>
+
+<div class="book">
+<img src="sinai2.jpg">
+<h3>سيناء</h3>
+<a href="كتب/DOC-20261107-WA0003.pdf">اقرأ الكتاب</a>
+</div>
+
+</section>
 
 <section id="about">
 <h2>من أنا</h2>
-<p>أنا محمود العزب، بن يسري العزب. أؤمن أن الأصل والاحترام هما أساس أي نجاح.</p>
-</section>
-
-<section id="legacy">
-<h2>الإرث</h2>
-<p>إرثنا هو الكرامة والجدعنة واحترام الناس. بنكمل الطريق بنفس الأصل.</p>
+<p>أنا محمود العزب، بن يسري العزب. كاتب، وسلسلة كتبي الالكترونية دي هي حكايتي.</p>
 </section>
 
 <section id="contact">
